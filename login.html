@@ -1,0 +1,17 @@
+<html>
+<body>
+<form>
+Username: <input name="username"><br>
+Password: <input name="password"><br>
+<input type="submit" value="Login">
+</form>
+<audio id="rick" src="rickroll.mp3"></audio>
+<script>
+var audio = document.getElementById('rick');
+document.querySelectorAll('input').forEach(function(input) {
+    input.onkeydown = function() { audio.play(); };
+    input.onkeyup = function() { audio.pause(); };
+});
+</script>
+</body>
+</html>
